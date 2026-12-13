@@ -1,0 +1,175 @@
+(footprint "shaft potentiometer 6mm 3D"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Potentiometer, horizontal, Piher PC-16 Single, http://www.piher-nacesa.com/pdf/20-PC16v03.pdf")
+	(tags "Potentiometer horizontal Piher PC-16 Single")
+	(property "Reference" "REF**"
+		(at 0 -14.25 0)
+		(layer "F.SilkS")
+		(uuid "45d4b100-a01f-48db-b746-4494198c7aa4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "shaft potentiometer 6mm 3D"
+		(at 0 4.25 0)
+		(layer "F.Fab")
+		(uuid "89cca290-11d5-4026-93f1-467de7f438ac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f66406df-3a93-4125-a94a-29d2298c9cab")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "5mm between pins, horizontal "
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0495f657-b9f1-4258-b02b-aa269aaf90b9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -1.61 -13.11)
+		(end 3.81 -13.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6c6859ed-733e-4bcf-a2cd-82f8cc94f2c2")
+	)
+	(fp_line
+		(start -1.61 3.11)
+		(end -1.61 -13.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "11d7745a-4309-4357-84e7-2f73f17bf471")
+	)
+	(fp_line
+		(start 3.81 -13.11)
+		(end 3.81 3.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "23460b72-12e2-487b-bf6b-41466d48ad80")
+	)
+	(fp_line
+		(start 3.81 3.11)
+		(end -1.61 3.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "89562172-331f-40dd-ba27-d123161d10f6")
+	)
+	(fp_rect
+		(start -1.75 -13.25)
+		(end 3.81 3.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "22a3eb15-28da-441b-b4c7-6c792a0b4c9b")
+	)
+	(fp_rect
+		(start -1.65 -13)
+		(end 3.81 3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "cb3a038b-0f67-4fb6-bd66-eff7fada9e30")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.5 -5 0)
+		(layer "F.Fab")
+		(uuid "bf49a2ed-2316-4853-a945-f8026b5440f6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 2.34 2.34)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6f668a36-13b8-4132-98f7-774e4fba6a8c")
+	)
+	(pad "2" thru_hole circle
+		(at 0 -5)
+		(size 2.34 2.34)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fb69624f-dd6c-4b30-9717-387cb7c15782")
+	)
+	(pad "3" thru_hole circle
+		(at 0 -10)
+		(size 2.34 2.34)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "961989b7-76a6-4dc9-b618-d9087814b029")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Piher_PC-16_Single_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "C:/Users/jakub/OneDrive/Dokumente/szkola/0001 Polibuda/Make Electronics/Arduino Metronome Project/ArduinoMetronome/footprints/R16148 6mm shaft potentiometer 3D.STEP"
+		(offset
+			(xyz 6.5 5 1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 -180 90)
+		)
+	)
+)

@@ -1,0 +1,169 @@
+(footprint "18650 battery holder"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -1 -5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ea17f718-5de6-4c78-884b-394f12df84a9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "18650 battery holder"
+		(at -1 7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4c2b0919-cb33-4355-a027-e82fe3c889df")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "32e4d456-fa20-4128-b2a8-8d87aeedbac0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "df6fead5-1d28-400b-b18c-de96442e5036")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_text user "+"
+		(at -37 -2.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "595d03c2-d96d-467a-8c11-39ec06856745")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "-"
+		(at 34 -2.4 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e6abd730-a79e-4b15-9800-18618167be00")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e6034820-2e2f-4086-902a-9130122e8efc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -27 0)
+		(size 3.5 3.5)
+		(drill 3)
+		(layers "*.Mask")
+		(uuid "7ee409ae-e3ca-4dcd-b464-4138e7b7c331")
+	)
+	(pad "" np_thru_hole circle
+		(at 26 0)
+		(size 3.5 3.5)
+		(drill 3)
+		(layers "*.Mask")
+		(uuid "d20aeb50-b8d7-4d1e-98e6-1c7777ef87af")
+	)
+	(pad "1" thru_hole circle
+		(at -36.6 0)
+		(size 2.5 2.5)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c8622a76-01e9-4610-b2d9-a1510cf286df")
+	)
+	(pad "2" thru_hole circle
+		(at 34.6 0)
+		(size 2.5 2.5)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b225c0cb-b51b-41df-93c4-b72b8cc17f08")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.SilkS")
+		(uuid "2d31ca97-1729-43f6-b280-9522d26bc5ec")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -38.5 -10) (xy 36.5 -10) (xy 36.5 11) (xy -38.5 11)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "C:/Users/jakub/OneDrive/Dokumente/szkola/0001 Polibuda/Make Electronics/Arduino Metronome Project/ArduinoMetronome/footprints/battery mount 3D.STEP"
+		(offset
+			(xyz -1 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

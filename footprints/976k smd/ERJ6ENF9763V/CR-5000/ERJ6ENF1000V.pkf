@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "ERJ6ENF1000V"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "ERJ6ENF1000V")
+        (spec "default")
+    )
+)

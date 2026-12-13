@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "ECEA1EKS4R7"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2020-08-12-05:52:06)
+    (mountForm default
+        (footprintRef "CAPPRD150W50D400H600")
+        (spec "System")
+    )
+)

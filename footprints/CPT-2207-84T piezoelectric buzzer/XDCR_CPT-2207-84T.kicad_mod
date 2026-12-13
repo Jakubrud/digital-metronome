@@ -1,0 +1,116 @@
+(footprint "XDCR_CPT-2207-84T"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.225 -12.035 0)
+		(layer "F.SilkS")
+		(uuid "631f80e0-08bf-462c-b34f-1adc78b866f4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "XDCR_CPT-2207-84T"
+		(at 7.395 12.065 0)
+		(layer "F.Fab")
+		(uuid "c4288e38-f8b3-4087-a038-5cde7159d283")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "287dc501-197a-4b82-9c5f-24be0710d77f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fe774ce7-eb00-4164-9a1a-22a4f97e20b6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center 0 0)
+		(end 11 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f1b2da8d-8998-4399-8bd3-67b63b00e20e")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 11.25 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c51b1c0e-ff9e-4281-971e-9d4f0dbc3f89")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 11 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c84e232e-7d91-4146-815d-c6def1db960d")
+	)
+	(pad "1" thru_hole circle
+		(at -5 0)
+		(size 3 3)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "29e8c978-2037-4102-88bd-d211dea649fc")
+	)
+	(pad "2" thru_hole circle
+		(at 5 0)
+		(size 3 3)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "580a4cc5-f787-4ab1-b0d4-269b1b1f3c40")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/jakub/OneDrive/Dokumente/szkola/0001 Polibuda/Make Electronics/Arduino Metronome Project/ArduinoMetronome/footprints/CPT-2207-84T piezoelectric buzzer/CPT-2207-84T.step"
+		(offset
+			(xyz 0 0 9)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

@@ -1,0 +1,202 @@
+(footprint "INDM6965X300N"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "IHLP2525")
+	(tags "Inductor")
+	(property "Reference" "L**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "9a595998-f4cf-4fb1-8790-f117eba863ba")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "INDM6965X300N"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5772a193-5c0a-448b-be1c-2ef1d1bfbe05")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "79d084e4-295a-4133-8b25-1886d8d74771")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "330d5d1a-b3c0-4804-8f8c-0238dd103cb4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.43 3.235)
+		(end 3.43 3.235)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "15ab67a1-6c64-46b9-b721-776b4fb11455")
+	)
+	(fp_line
+		(start 3.43 -3.235)
+		(end -3.43 -3.235)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f40b6180-ecfc-4144-86c4-bad2e359cc8d")
+	)
+	(fp_line
+		(start -4.35 -3.612)
+		(end 4.35 -3.612)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "24f18335-8ceb-4ad1-b163-539060605a79")
+	)
+	(fp_line
+		(start -4.35 3.612)
+		(end -4.35 -3.612)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f9b7824b-ec87-4ee1-a1a2-1ce21346aedd")
+	)
+	(fp_line
+		(start 4.35 -3.612)
+		(end 4.35 3.612)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7deb6192-605c-4cf3-af18-6497a6eb2203")
+	)
+	(fp_line
+		(start 4.35 3.612)
+		(end -4.35 3.612)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1c1bfa6f-0853-4fb8-bd26-63b345ec96b2")
+	)
+	(fp_line
+		(start -3.43 -3.235)
+		(end 3.43 -3.235)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cc18a077-5716-43c2-b39e-a4333d55f388")
+	)
+	(fp_line
+		(start -3.43 3.235)
+		(end -3.43 -3.235)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8819c9dd-d5ca-4bd5-bcfc-7267847585f5")
+	)
+	(fp_line
+		(start 3.43 -3.235)
+		(end 3.43 3.235)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "04f7f0d5-8378-4446-8974-178677bc6dc7")
+	)
+	(fp_line
+		(start 3.43 3.235)
+		(end -3.43 3.235)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8471369c-ef86-4f28-b4b2-c57148bcdf89")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "84a1e47e-299b-49d6-afd7-57919bf34a09")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.9 0)
+		(size 2.4 3.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fda2613f-433d-447d-915f-1c70886c4ea6")
+	)
+	(pad "2" smd rect
+		(at 2.9 0)
+		(size 2.4 3.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b6b8a5cd-19e7-4cb1-b49a-ff25ab35b32d")
+	)
+	(embedded_fonts no)
+	(model "IHLP2525CZER4R7M01.stp"
+		(offset
+			(xyz -1.489999987 5.329999844 -2.400000059)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+	(model "C:/Users/jakub/OneDrive/Dokumente/szkola/0001 Polibuda/Make Electronics/Arduino Metronome Project/ArduinoMetronome/footprints/4,7 uH inductor/IHLP2525CZER4R7M01/3D/IHLP2525CZER4R7M01.stp"
+		(offset
+			(xyz -1.5 5 -2.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

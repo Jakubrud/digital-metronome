@@ -1,0 +1,234 @@
+(footprint "ERJ6ENF1000V"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "ERJ6EN")
+	(tags "Resistor")
+	(property "Reference" "R**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "17a7adf7-8e63-4d7b-b34b-03c9ed3af4a7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "ERJ6ENF1000V"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "1a1241e1-2263-4015-bbff-82332bac505c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "941bc60e-fd04-48c3-83a4-6b144240d77c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a6e651cf-17b3-4e30-aa38-2bd6226b1b65")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.2 -0.1)
+		(end -2.2 -0.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e4782583-4e3f-40da-90c0-631a29612c9e")
+	)
+	(fp_line
+		(start -2.2 0.1)
+		(end -2.2 0.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "73299947-83c8-4e62-bca1-869f1b902c3e")
+	)
+	(fp_line
+		(start 0 -0.525)
+		(end 0 0.525)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5f1562cb-e303-4764-877c-5cfaa28df6b3")
+	)
+	(fp_arc
+		(start -2.2 -0.1)
+		(mid -2.1 0)
+		(end -2.2 0.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eb326575-34d2-4b73-b01b-0041c3e59df4")
+	)
+	(fp_arc
+		(start -2.2 0.1)
+		(mid -2.3 0)
+		(end -2.2 -0.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a0bbbaab-32b0-4552-b3c6-7ef118cbfe60")
+	)
+	(fp_line
+		(start -2.75 -1.625)
+		(end 2.75 -1.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cd6005d3-78bb-4dfa-ad61-a00bb3d674e0")
+	)
+	(fp_line
+		(start -2.75 1.625)
+		(end -2.75 -1.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c60938d6-84c7-4729-a463-260ac396e768")
+	)
+	(fp_line
+		(start 2.75 -1.625)
+		(end 2.75 1.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1282f9a5-a5ba-404e-9963-b4b207f9885f")
+	)
+	(fp_line
+		(start 2.75 1.625)
+		(end -2.75 1.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cd2c21be-465b-431b-bf01-7f2932d50a5d")
+	)
+	(fp_line
+		(start -1 -0.625)
+		(end 1 -0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6a3226a6-ce25-455e-a27a-f53951997171")
+	)
+	(fp_line
+		(start -1 0.625)
+		(end -1 -0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cef6546b-8611-4d96-aad1-11bd0d5bed71")
+	)
+	(fp_line
+		(start 1 -0.625)
+		(end 1 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e3de14e1-4176-4991-ab70-b04666c4c722")
+	)
+	(fp_line
+		(start 1 0.625)
+		(end -1 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d39933c0-a4fb-4336-884b-06c7a387e0f4")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "422907a3-e662-4e3a-aa6d-d50323c0f3de")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.175 0)
+		(size 1.15 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bc9e7554-9978-4657-abe9-bcffd7cb9ce9")
+	)
+	(pad "2" smd rect
+		(at 1.175 0)
+		(size 1.15 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "91f32db4-e172-4e0a-88ad-389cedc7703f")
+	)
+	(embedded_fonts no)
+	(model "ERJ6ENF9763V.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "C:/Users/jakub/OneDrive/Dokumente/szkola/0001 Polibuda/Make Electronics/Arduino Metronome Project/ArduinoMetronome/footprints/976k smd/ERJ6ENF9763V/3D/ERJ6ENF9763V.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

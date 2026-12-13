@@ -1,0 +1,9 @@
+Manufacturer=Microchip
+PartNumber=MCP1640T-I/CHY
+PartCategory=Integrated Circuit
+PackageCategory=SOT23 (6-Pin)
+PinCount=6
+Version=6.1
+Released=2015-11-03 01:33:27
+Downloaded=2026-07-31 10:58:05
+3D=Y

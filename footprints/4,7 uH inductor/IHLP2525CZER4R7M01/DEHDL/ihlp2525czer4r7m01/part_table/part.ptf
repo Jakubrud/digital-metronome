@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'IHLP2525CZER4R7M01'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "TME_ELECTRONIC_COMPONENTS_PART_NUMBER", "TME_ELECTRONIC_COMPONENTS_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Vishay", "IHLP2525CZER4R7M01" (!) = "", "INDM6965X300N", "Inductor Moulded", "", "", "Inductor IHLP SMD 2525 4.7uH Vishay IHLP2525CZ-01 Series Shielded Wire-wound SMD Inductor 4.7 uH +/-20% 5.5A Idc", "https://componentsearchengine.com/Datasheets/2/IHLP2525CZER4R7M01.pdf", "3 mm"
+END_PART
+
+END.

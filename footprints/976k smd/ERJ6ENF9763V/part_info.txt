@@ -1,0 +1,9 @@
+Manufacturer=Panasonic
+PartNumber=ERJ6ENF9763V
+PartCategory=Resistor
+PackageCategory=Other
+PinCount=2
+Version=4.2
+Released=2023-03-07 10:41:56
+Downloaded=2026-07-31 13:07:02
+3D=Y

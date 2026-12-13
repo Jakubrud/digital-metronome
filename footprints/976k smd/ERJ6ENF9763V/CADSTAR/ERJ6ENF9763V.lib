@@ -1,0 +1,16 @@
+.ERJ6ENF9763V :1 ;Panasonic ERJ6EN Series Precision Thick Film Surface Mount Resistor 0805 Case 976k +/-1% 0.125W +/-100ppm/C
+ERJ6ENF1000V
+*STM R
+*NGS
+*PLB 1="1" 2="2"
+*MXP 2
+*DFN ERJ6ENF9763V
+~!TME Electronic Components Part Number (-)
+~!TME Electronic Components Price/Stock (-)
+~!Manufacturer_Name (Panasonic)
+~!Manufacturer_Part_Number (ERJ6ENF9763V)
+~!Link Datasheet (-)
+~!Height (0.7mm)
+~!3D_Model (ERJ6ENF9763V)
+ERJ6ENF9763V
+1.1!U 2.1!U 

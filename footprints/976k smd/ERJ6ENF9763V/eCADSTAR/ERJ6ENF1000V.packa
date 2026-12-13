@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "ERJ6ENF9763V"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2021-05-13-15:02:59)
+    (mountForm default
+        (footprintRef "ERJ6ENF1000V")
+        (spec "System")
+    )
+)

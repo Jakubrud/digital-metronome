@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "CAPPRD150W50D400H600"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "CAPPRD150W50D400H600")
+        (spec "default")
+    )
+)

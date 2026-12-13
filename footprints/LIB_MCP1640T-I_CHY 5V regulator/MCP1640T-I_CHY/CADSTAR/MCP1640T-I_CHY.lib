@@ -1,0 +1,16 @@
+.MCP1640T-I_CHY :1 ;Microchip MCP1640T-I/CHY, Boost Converter, Step Up 0.35A Adjustable, 2  5.5 V, 575 kHz, 6-pin SOT-23
+SOT95P270X145-6N
+*STM IC
+*NGS
+*PLB 1="SW" 2="GND" 3="EN" 4="VFB" 5="VOUT" 6="VIN"
+*MXP 6
+*DFN MCP1640T-I_CHY
+~!TME Electronic Components Part Number (-)
+~!TME Electronic Components Price/Stock (-)
+~!Manufacturer_Name (Microchip)
+~!Manufacturer_Part_Number (MCP1640T-I/CHY)
+~!Link Datasheet (https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-SFU1/DSASFU10002287.pdf)
+~!Height (1.45mm)
+~!3D_Model (MCP1640T-I_CHY)
+MCP1640T-I_CHY
+1.1!U 2.1!U 3.1!U 6.1!U 5.1!U 4.1!U 

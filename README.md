@@ -11,7 +11,7 @@ A functional metronome designed by Jakub Rudnicki with a  with a custom PCB and 
 
 ## Features
 - **Controls:** Tactile buttons for tempo adjustment and stop function, potentiometers for volume and contrast control
-- **Output:**   Piezo buzzer for auditory beat indicatotion
+- **Output:**   Piezo buzzer for auditory beat indication
 - **Power:**    3,6V 18650 battery, conversion to 5V by a boost converter
 
 ## Hardware Overview
